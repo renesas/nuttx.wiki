@@ -1,59 +1,19 @@
-Welcome to Renesas nuttx wiki!
+# **Welcome to the NuttX for Renesas MCU/MPU**
+# Overview
+NuttX RTOS is an open-source, real-time operating system (RTOS) designed for embedded and IoT applications. It is lightweight, scalable, and supports a wide range of architectures.
 
-# Outline
-* This is very early prototype NuttX for RZ/V2H.
+This repository in combine with the https://github.com/renesas/hal_renesas enable the NuttX Kernel to be able to run on Renesas devices.
 
-# Getting Started Guide
-* This guide explains how to set up the environment, build NuttX, and run it on supported hardware.
-## 1. Prerequisites
-Before building NuttX for the RZ/V2H EVK, make sure the following tools are installed on your host machine:
-* Linux host system (Ubuntu 22.04 or newer is recommended)
-* Git
-* GNU make
-* GCC cross-toolchain for ARM
-* Python 3
-* CMake (if required by the selected configuration)
-* Renesas flash/debug tools, depending on the debug interface used
-* A supported debug probe such as J-Link, or other compatible tool
+# Renesas MCU/MPU NuttX support
+Detail of all Renesas MCU/MPU NuttX on main NuttX repository can be found at [NuttX official documentation](https://nuttx.apache.org/docs/latest/platforms/renesas/index.html)
 
-## 2. Download the Source Code
-Clone the NuttX repository and configure the target board:
+About detail support status of each MCU/MPU family please visit:
+* [Renesas RZ NuttX Support](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support)
 
-`git clone https://github.com/renesas/nuttx.git nuttx`
+For any any request, discussion or concern related to Renesas NuttX support you can contact Renesas FAE.
 
-`git clone https://github.com/apache/nuttx-apps.git apps`
+# NuttX Project related links:
 
-`git clone https://github.com/renesas/hal_renesas.git external/hal_renesas`
-
-`cd nuttx`
-
-Note: T.B.D
-
-## 3. Configure the Board
-Select the board configuration for the RZ/V2H EVK:
-
-`./tools/configure.sh rzv2h-eck:nsh`
-
-Use the configuration that matches the RZ/V2H EVK platform and the desired application profile (for example, NSH, bare-metal, or a custom board configuration).
-
-## 4. Build the Firmware
-Compile the project using the selected configuration:
-
-`make -j$(nproc)`
-
-This will generate the firmware image for the target board.
-
-## 5. Flash the Image
-Connect the board to your host machine and program the generated image using the appropriate Renesas or debug tool.
-
-The exact flash procedure depends on the programmer and board setup. Refer to the board documentation and the selected debugger instructions for the correct steps.
-
-## 6. Run the System
-
-After flashing, power on the board and verify that NuttX boots successfully. You can then access the console, run commands, and test the system behavior.
-
-
-## 7. Troubleshooting
-If the build or boot fails, check the following:
-* Toolchain is correctly installed and configured
-* Serial console settings are correct
+* https://nuttx.apache.org/
+* https://nuttx.apache.org/docs/latest/
+* https://github.com/nuttx
