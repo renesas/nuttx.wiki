@@ -9,6 +9,7 @@ Detail of all Renesas MCU/MPU NuttX on main NuttX repository can be found at [Nu
 
 About detail support status of each MCU/MPU family please visit:
 * [Renesas RZ NuttX Support](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support)
+* [Renesas RX NuttX Support](https://github.com/renesas/nuttx/wiki/Renesas-RX-NuttX-Support)
 
 For any any request, discussion or concern related to Renesas NuttX support you can contact Renesas FAE.
 
