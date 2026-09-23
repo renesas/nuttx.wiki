@@ -5,7 +5,7 @@ NuttX RTOS is an open-source, real-time operating system (RTOS) designed for emb
 This repository in combine with the https://github.com/renesas/hal_renesas enable the NuttX Kernel to be able to run on Renesas devices.
 
 # Renesas MCU/MPU NuttX support
-Detail of all Renesas MCU/MPU NuttX on main NuttX repository can be found at [NuttX official documentation](https://nuttx.apache.org/docs/latest/platforms/renesas/index.html)
+Details of Renesas MCUs/MPUs supported in the main NuttX repository are not yet available.
 
 About detail support status of each MCU/MPU family please visit:
 * [Renesas RZ NuttX Support](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support)
