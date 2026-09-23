@@ -35,4 +35,4 @@ The following content in this page describes current Zephyr support status for R
 |Branch name | Information
 | -- | -- |
 | [wip_rzv2h](https://github.com/renesas/nuttx/tree/wip_rzv2h) | Work in progress for RZ platforms. Contain latest supports for RZ platforms. It included modules under review in Pull Request (PR).|
-
+| [wip_rzv2h_nuttx](https://github.com/renesas/hal_renesas/tree/wip_rzv2h_nuttx) | Work-in-progress branch for Renesas HAL platforms.|
