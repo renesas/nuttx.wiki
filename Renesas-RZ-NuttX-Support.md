@@ -8,27 +8,28 @@ The following content in this page describes current Zephyr support status for R
 | Device name | Status | Samples and demo Hardware connection |
 | :--- | :--- | :--- |
 | [RZ/V2H-EVK](https://www.renesas.com/en/design-resources/boards-kits/rz-v2h-evk)| Available on NuttX main repository: [RZ/V2H-EVK  documentation](https://github.com/renesas/nuttx/blob/wip_rzv2h/Documentation/platforms/arm/rzv2h/index.rst)| [RZ/V2H-EVK Sample and Demo hardware configuration](https://github.com/renesas/nuttx/blob/wip_rzv2h/Documentation/platforms/arm/rzv2h/boards/rzv2h-evk/index.rst)|
+| [RZ/V2H-RDK](https://www.renesas.com/en/design-resources/boards-kits/ws125-v2hrdkrefz)| Available on NuttX main repository: [RZ/V2H-RDK  documentation](https://github.com/renesas/nuttx/blob/wip_rzv2h/Documentation/platforms/arm/rzv2h/index.rst)| [RZ/V2H-RDK Sample and Demo hardware configuration](https://github.com/renesas/nuttx/blob/wip_rzv2h/Documentation/platforms/arm/rzv2h/boards/rzv2h-rdk/index.rst)|
 
 # HWIP support status:
 
-* RZ/V2x (Sub-core CR8_0): RZ/V2H
+* RZ/V2x (Sub-core CR8_0): RZ/V2H-EVK and RZ/V2H-RDK
 
-| Renesas HW IP | Mapping to NuttX | Status | Board |
-| -- | -- | -- | -- |
-| I/O Ports | GPIO/Pinctrl | Available | RZ/V2H |
-| SCI-B (UART) | UART | Available | RZ/V2H |
-| SPI-B | SPI | Available | RZ/V2H |
-| RIIC | I2C (Master) | Available | RZ/V2H |
-| PTM | System tick (private timer, internal only BSP) | Available | RZ/V2H |
-| CPG | Clock Control (internal only BSP) | Available | RZ/V2H |
-| ADC12 | ADC | Available | RZ/V2H |
-| GPT | PWM | Available | RZ/V2H |
-| RTC | RTC | Available | RZ/V2H |
-| CANFD | CAN | Not present | RZ/V2H |
-| QSPI | Flash | Not present | RZ/V2H |
-| SDIO | SDIO/SD-MMC | Not present | RZ/V2H |
-| OPENAMP (inter-core A55<=>R8) | RPMsg/remoteproc | Not present | RZ/V2H |
-| Ethernet | Ethernet MAC | Not present | RZ/V2H |
+| Renesas HW IP | Mapping to NuttX | Status | Board | Remark |
+| -- | -- | -- | -- | -- |
+| I/O Ports | GPIO/Pinctrl | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| SCI-B (UART) | UART | Available | RZ/V2H-EVK, RZ/V2H-RDK  |-- |
+| SPI-B | SPI | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| RIIC | I2C (Master) | Available | RZ/V2H-EVK | The RDK board has no RIIC pin. |
+| PTM | System tick (private timer, internal only BSP) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| CPG | Clock Control (internal only BSP) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| ADC12 | ADC | Available | RZ/V2H-EVK | The RDK board has no ADC pin. |
+| GPT | PWM | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| RTC | RTC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| CANFD | CAN | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| QSPI | Flash | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| SDIO | SDIO/SD-MMC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| OPENAMP (inter-core A55<=>R8) | RPMsg/remoteproc | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| Ethernet | Ethernet MAC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 
 # WIP integration branch information
 
