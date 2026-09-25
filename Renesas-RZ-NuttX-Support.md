@@ -16,7 +16,7 @@ The following content in this page describes current NuttX support status for Re
 
 | Renesas HW IP | Mapping to NuttX | Status | Board | Remark |
 | -- | -- | -- | -- | -- |
-| I/O Ports | GPIO/Pinctrl | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| I/O Ports | GPIO | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | SCI-B (UART) | UART | Available | RZ/V2H-EVK, RZ/V2H-RDK  |-- |
 | SPI-B | SPI | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | RIIC | I2C (Master) | Available | RZ/V2H-EVK | The RDK board has no RIIC pin. |
@@ -28,7 +28,7 @@ The following content in this page describes current NuttX support status for Re
 | CANFD | CAN | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | QSPI | Flash | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | SDIO | SDIO/SD-MMC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| OPENAMP (inter-core A55<=>R8) | RPMsg/remoteproc | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| OpenAMP (inter-core A55<=>R8) | RPMsg/remoteproc | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | Ethernet | Ethernet MAC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 
 # WIP integration branch information
