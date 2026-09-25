@@ -1,4 +1,4 @@
-The following content in this page describes current Zephyr support status for Renesas RZ MPU family, for detail about RZ MPU, please visit [RZ 32 & 64-Bit Microprocessors (MPUs)](https://www.renesas.com/en/products/microcontrollers-microprocessors/rz-mpus)
+The following content in this page describes current NuttX support status for Renesas RZ MPU family, for detail about RZ MPU, please visit [RZ 32 & 64-Bit Microprocessors (MPUs)](https://www.renesas.com/en/products/microcontrollers-microprocessors/rz-mpus)
 
 # Table of contents
 * [List of supported RZ devices on Nuttx](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support#list-of-supported-rz-devices-on-nuttx)
