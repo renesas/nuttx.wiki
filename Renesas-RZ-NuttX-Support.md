@@ -3,6 +3,8 @@ The following content in this page describes current NuttX support status for Re
 # Table of contents
 * [List of supported RZ devices on Nuttx](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support#list-of-supported-rz-devices-on-nuttx)
 * [HWIP support status](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support#hwip-support-status)
+* [RZ/V2H RDK Driver pin mapping](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support#rzv2h-rdk-driver-pin-mapping)
+* [WIP integration branch information](https://github.com/renesas/nuttx/wiki/Renesas-RZ-NuttX-Support#wip-integration-branch-information)
 
 # List of supported RZ devices on Nuttx
 | Device name | Status | Samples and demo Hardware connection |
