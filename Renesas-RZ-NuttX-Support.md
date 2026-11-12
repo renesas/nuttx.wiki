@@ -49,6 +49,7 @@ The following content in this page describes current NuttX support status for Re
 | SPI | SPI0 MOSI | J1 - 19 | P90 |
 |  | SPI0 MISO | J1 - 21 | P91 |
 |  | SPI0 SCK | J1 - 23 | P92 |
+|  | SPI0 SS0| J1 - 24 | P93 |
 | PWM | GPT6 PWM output | J1 - 32 | PA4 |
 | I2C | SCI7 I2C SDA | J1 - 3 | P76 |
 |  | SCI7 I2C SCL | J1 - 5 | P77 |
