@@ -32,6 +32,31 @@ The following content in this page describes current NuttX support status for Re
 | SDIO | SDIO/SD-MMC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | Ethernet | Ethernet MAC | Not Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 
+
+# RZ/V2H RDK Driver pin mapping
+
+| Driver | Function | RZV2H RDK header | Pin |
+|---|---|---|---|
+| UART | SCI0 TXD (console) | J1 - 22 | P50 |
+|  | SCI0 RXD (console) | J1 - 36 | P51 |
+|  | SCI1 TXD | J1 - 37 | P52 |
+|  | SCI1 RXD | J1 - 31 | P53 |
+| GPIO | GPIO Input/Output | J1 - 29 | PA0 |
+|  | GPIO Output | On-board LED D4 | PB4 |
+|  | GPIO Output | On-board LED D5 | PB5 |
+| SPI | SPI0 MOSI | J1 - 19 | P90 |
+|  | SPI0 MISO | J1 - 21 | P91 |
+|  | SPI0 SCK | J1 - 23 | P92 |
+| PWM | GPT6 PWM output | J1 - 32 | PA4 |
+| I2C | SCI7 I2C SDA | J1 - 3 | P76 |
+|  | SCI7 I2C SCL | J1 - 5 | P77 |
+| CAN | CANFD0 TX | J2 (through the TCAN1046 transceiver) | P80 |
+|  | CANFD0 RX | J2 (through the TCAN1046 transceiver) | P81 |
+|  | CANFD0 standby | Transceiver STB1 | PA2 |
+|  | CANFD3 TX | J3 (through the TCAN1046 transceiver) | P86 |
+|  | CANFD3 RX | J3 (through the TCAN1046 transceiver) | P87 |
+|  | CANFD3 standby | Transceiver STB2 | PA3 |
+
 # WIP integration branch information
 
 |Branch name | Information
