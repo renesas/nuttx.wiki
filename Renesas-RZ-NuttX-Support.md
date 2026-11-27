@@ -19,7 +19,7 @@ The following content in this page describes current NuttX support status for Re
 | Renesas HW IP | Mapping to NuttX | Status | Board | Remark |
 | -- | -- | -- | -- | -- |
 | I/O Ports | GPIO | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| SCI (UART mode) | UART | Available | RZ/V2H-EVK, RZ/V2H-RDK  |-- |
+| SCI (UART) | UART | Available | RZ/V2H-EVK, RZ/V2H-RDK  |-- |
 | SPI-B | SPI | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | RIIC | I2C (Master) | Available | RZ/V2H-EVK | The RDK board has no RIIC pin. |
 | PTM | System tick (private timer, internal only BSP) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
@@ -27,7 +27,7 @@ The following content in this page describes current NuttX support status for Re
 | ADC12 | ADC | Available | RZ/V2H-EVK | The RDK board has no ADC pin. |
 | GPT | PWM | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | RTC | RTC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| SCI (simple I2C mode)| I2C (Master) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| SCI (I2C)| I2C (Master) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | CANFD | CAN | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | QSPI | Flash | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | MHU | OpenAMP (inter-core A55<=>R8) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
