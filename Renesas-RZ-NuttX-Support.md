@@ -30,9 +30,9 @@ The following content in this page describes current NuttX support status for Re
 | SCI (simple I2C mode)| I2C (Master) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | CANFD | CAN | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 | QSPI | Flash | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| OpenAMP (inter-core A55<=>R8) | RPMsg/remoteproc | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| SDIO | SDIO/SD-MMC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
-| Ethernet | Ethernet MAC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| MHU | OpenAMP (inter-core A55<=>R8) | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| SDHI | SDIO/SD-MMC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
+| GBETH | Ethernet MAC | Available | RZ/V2H-EVK, RZ/V2H-RDK | -- |
 
 
 # RZ/V2H RDK Driver pin mapping
